@@ -6,8 +6,8 @@
  
 ## 👋 Sobre mim
  
-- 🔭 Tenho interesse em ciência de dados, desenvolvimento web, IA, devops, etc.
-- 🌱 Atualmente estou aprendendo typescript e python.
+- 🔭 Tenho interesse em ciência de dados, desenvolvimento web e automações.
+- 🌱 Atualmente estou aprendendo SQL e Python.
 - 💼 Estou em busca de contribuir para a comunidade dev e adquirir novos conhecimentos.
 
 ---
